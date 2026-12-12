@@ -1,6 +1,18 @@
-# ━━ MAIN TEAM │ АВТОМАТИЗАЦИЯ DISCORD-СЕРВЕРА И USDT-РЕФЕРАЛЬНАЯ СИСТЕМА
+<div align="center">
+
+# Discord Team Bot
+
+**Discord-бот для команды: автоматизация сервера и реферальная система в USDT**
 
 [![tests](https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
+![discord.py](https://img.shields.io/badge/discord.py-5865F2?logo=discord&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+## О проекте
 
 Производственный асинхронный Discord-бот для сообщества **MAIN TEAM**, разработанный на **Python 3.11+**, **discord.py 2.x** и **SQLite (aiosqlite, режим WAL)**.
 
