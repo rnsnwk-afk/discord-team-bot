@@ -1,5 +1,7 @@
 # ━━ MAIN TEAM │ АВТОМАТИЗАЦИЯ DISCORD-СЕРВЕРА И USDT-РЕФЕРАЛЬНАЯ СИСТЕМА
 
+[![tests](https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml)
+
 Производственный асинхронный Discord-бот для сообщества **MAIN TEAM**, разработанный на **Python 3.11+**, **discord.py 2.x** и **SQLite (aiosqlite, режим WAL)**.
 
 Проект полностью адаптирован для запуска как на обычном сервере (Linux/VPS), так и **на смартфоне Android через приложение Termux** без необходимости прав суперпользователя (root).
