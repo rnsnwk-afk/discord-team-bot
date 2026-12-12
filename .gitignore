@@ -1,0 +1,68 @@
+# Секретные ключи и окружение
+.env
+.env.local
+.env.*.local
+
+# База данных и логи
+data/
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+
+# Кэш Python и виртуальное окружение
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+.coverage
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+# secrets and runtime data: never commit
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+.secrets/
+sessions/
+tdata/
+*.key
+*.pem
+*.keystore
+*.jks
+google-services.json
+*firebase-key*.json
+data-mainnet/
+instances/
+# databases, logs, archives
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+*.log.*
+*.zip
+*.apk
+*.aab
+*.pid
+# build and environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
+target/
+build/
+dist/
+.next/
+.mypy_cache/
+.pytest_cache/
