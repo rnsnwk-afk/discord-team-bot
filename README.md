@@ -1,18 +1,20 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Discord Team Bot — Управление сообществом">
+  </picture>
+</p>
 
-# Discord Team Bot
+<p align="center">
+  <a href="#start"><img src="docs/readme/start-violet.svg" alt="Запуск" width="112"></a> &nbsp;
+  <a href="https://github.com/rnsnwk-afk/discord-team-bot/archive/refs/heads/main.zip"><img src="docs/readme/zip.svg" alt="Скачать ZIP" width="147"></a>
+</p>
 
-**Discord-бот для команды: автоматизация сервера и реферальная система в USDT**
+<p align="center"><strong>Discord-бот для команды: автоматизация сервера и реферальная система в USDT</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/Python%203.11+-3776AB?logo=python&logoColor=white)
-![discord.py](https://img.shields.io/badge/discord.py-5865F2?logo=discord&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+<p align="center"><sub>Python · discord.py · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
-</div>
-
-## О проекте
+## <a><img src="docs/readme/people.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
 Производственный асинхронный Discord-бот для сообщества **MAIN TEAM**, разработанный на **Python 3.11+**, **discord.py 2.x** и **SQLite (aiosqlite, режим WAL)**.
 
@@ -68,6 +70,8 @@ main-team-bot/
 └── tests/
     └── test_bot_logic.py   # Автоматические тесты балансов, рефералов и конкурентных выводов
 ```
+
+<a id="start"></a>
 
 ## ━━ 3. ПОШАГОВАЯ ИНСТРУКЦИЯ: ЗАПУСК НА ANDROID ЧЕРЕЗ TERMUX
 
@@ -357,4 +361,8 @@ python3 tests/test_bot_logic.py
 
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-violet.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
