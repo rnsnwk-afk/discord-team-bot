@@ -12,7 +12,13 @@
 
 <p align="center"><strong>Discord-бот для команды: автоматизация сервера и реферальная система в USDT</strong></p>
 
-<p align="center"><sub>Python · discord.py · SQLite · <a href="LICENSE">MIT</a></sub></p>
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml"><img src="https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/discord.py-5865F2?logo=discord&logoColor=white" alt="discord.py">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
+</p>
 
 ## <a><img src="docs/readme/people.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
@@ -365,4 +371,4 @@ python3 tests/test_bot_logic.py
   <a href="https://t.me/cunemu"><img src="docs/readme/dm-violet.svg" alt="Написать в Telegram" width="222"></a>
 </p>
 
-[![tests](https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/discord-team-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
